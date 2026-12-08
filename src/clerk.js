@@ -9,6 +9,9 @@ if (user !== 'clerk') {
 } else {
   const core = await import('/staff-core.js');
   drawDesk(app, core);
+  const entry = document.createElement('p');
+  entry.innerHTML = '<a href="/delegation.html">西站限物代领核验</a>';
+  app.append(entry);
 }
 
 function drawDesk(app, core) {
@@ -65,3 +68,4 @@ function drawDesk(app, core) {
     window.lastActionMs = performance.now() - start;
   };
 }
+

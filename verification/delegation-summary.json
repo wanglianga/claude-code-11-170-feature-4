@@ -1,0 +1,768 @@
+{
+  "site": "http://127.0.0.1:44127",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "scenarios": {
+    "validHandover": {
+      "navToFirstVerificationStableMs": 949.2,
+      "cls": {
+        "clsValue": 0,
+        "rawValue": 0,
+        "entryCount": 0,
+        "entries": []
+      },
+      "beforeArrival": {
+        "status": "等待核验",
+        "object": "LF-014",
+        "stock": "LF-014 · 在库",
+        "receiptCount": 0,
+        "receive": {
+          "x": 14,
+          "y": 348,
+          "left": 14,
+          "top": 348,
+          "w": 362,
+          "h": 42.5,
+          "bottom": 390.5
+        },
+        "receiveVisible": true,
+        "evidence": {
+          "x": 14,
+          "y": 140,
+          "left": 14,
+          "top": 140,
+          "w": 362,
+          "h": 158,
+          "bottom": 298
+        },
+        "evidenceLines": 5,
+        "evidenceOccupiedPx": 158,
+        "evidenceList": {
+          "scrollHeight": 120,
+          "clientHeight": 120,
+          "innerScrollRequired": false
+        },
+        "lines": [
+          {
+            "text": "—",
+            "placeholder": true,
+            "rect": {
+              "x": 25,
+              "y": 171,
+              "left": 25,
+              "top": 171,
+              "w": 340,
+              "h": 24,
+              "bottom": 195
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "—",
+            "placeholder": true,
+            "rect": {
+              "x": 25,
+              "y": 195,
+              "left": 25,
+              "top": 195,
+              "w": 340,
+              "h": 24,
+              "bottom": 219
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "—",
+            "placeholder": true,
+            "rect": {
+              "x": 25,
+              "y": 219,
+              "left": 25,
+              "top": 219,
+              "w": 340,
+              "h": 24,
+              "bottom": 243
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "—",
+            "placeholder": true,
+            "rect": {
+              "x": 25,
+              "y": 243,
+              "left": 25,
+              "top": 243,
+              "w": 340,
+              "h": 24,
+              "bottom": 267
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "—",
+            "placeholder": true,
+            "rect": {
+              "x": 25,
+              "y": 267,
+              "left": 25,
+              "top": 267,
+              "w": 340,
+              "h": 24,
+              "bottom": 291
+            },
+            "fullyInsideList": true
+          }
+        ],
+        "pageScrollHeight": 844,
+        "viewportHeight": 844
+      },
+      "afterArrival": {
+        "status": "有效",
+        "object": "LF-014",
+        "stock": "LF-014 · 在库",
+        "receiptCount": 0,
+        "receive": {
+          "x": 14,
+          "y": 348,
+          "left": 14,
+          "top": 348,
+          "w": 362,
+          "h": 42.5,
+          "bottom": 390.5
+        },
+        "receiveVisible": true,
+        "evidence": {
+          "x": 14,
+          "y": 140,
+          "left": 14,
+          "top": 140,
+          "w": 362,
+          "h": 158,
+          "bottom": 298
+        },
+        "evidenceLines": 5,
+        "evidenceOccupiedPx": 158,
+        "evidenceList": {
+          "scrollHeight": 120,
+          "clientHeight": 120,
+          "innerScrollRequired": false
+        },
+        "lines": [
+          {
+            "text": "本人授权",
+            "placeholder": false,
+            "rect": {
+              "x": 25,
+              "y": 171,
+              "left": 25,
+              "top": 171,
+              "w": 340,
+              "h": 24,
+              "bottom": 195
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "仅 LF-014",
+            "placeholder": false,
+            "rect": {
+              "x": 25,
+              "y": 195,
+              "left": 25,
+              "top": 195,
+              "w": 340,
+              "h": 24,
+              "bottom": 219
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "仅 K02",
+            "placeholder": false,
+            "rect": {
+              "x": 25,
+              "y": 219,
+              "left": 25,
+              "top": 219,
+              "w": 340,
+              "h": 24,
+              "bottom": 243
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "西站柜台",
+            "placeholder": false,
+            "rect": {
+              "x": 25,
+              "y": 243,
+              "left": 25,
+              "top": 243,
+              "w": 340,
+              "h": 24,
+              "bottom": 267
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "一次使用",
+            "placeholder": false,
+            "rect": {
+              "x": 25,
+              "y": 267,
+              "left": 25,
+              "top": 267,
+              "w": 340,
+              "h": 24,
+              "bottom": 291
+            },
+            "fullyInsideList": true
+          }
+        ],
+        "pageScrollHeight": 844,
+        "viewportHeight": 844
+      },
+      "buttonPositionChanged": false,
+      "evidenceAreaChanged": false,
+      "handover": {
+        "result": "K02 已实收 LF-014",
+        "geometry": {
+          "status": "有效",
+          "object": "LF-014",
+          "stock": "LF-014 · 已交付",
+          "receiptCount": 1,
+          "receive": {
+            "x": 14,
+            "y": 348,
+            "left": 14,
+            "top": 348,
+            "w": 362,
+            "h": 42.5,
+            "bottom": 390.5
+          },
+          "receiveVisible": true,
+          "evidence": {
+            "x": 14,
+            "y": 140,
+            "left": 14,
+            "top": 140,
+            "w": 362,
+            "h": 158,
+            "bottom": 298
+          },
+          "evidenceLines": 5,
+          "evidenceOccupiedPx": 158,
+          "evidenceList": {
+            "scrollHeight": 120,
+            "clientHeight": 120,
+            "innerScrollRequired": false
+          },
+          "lines": [
+            {
+              "text": "本人授权",
+              "placeholder": false,
+              "rect": {
+                "x": 25,
+                "y": 171,
+                "left": 25,
+                "top": 171,
+                "w": 340,
+                "h": 24,
+                "bottom": 195
+              },
+              "fullyInsideList": true
+            },
+            {
+              "text": "仅 LF-014",
+              "placeholder": false,
+              "rect": {
+                "x": 25,
+                "y": 195,
+                "left": 25,
+                "top": 195,
+                "w": 340,
+                "h": 24,
+                "bottom": 219
+              },
+              "fullyInsideList": true
+            },
+            {
+              "text": "仅 K02",
+              "placeholder": false,
+              "rect": {
+                "x": 25,
+                "y": 219,
+                "left": 25,
+                "top": 219,
+                "w": 340,
+                "h": 24,
+                "bottom": 243
+              },
+              "fullyInsideList": true
+            },
+            {
+              "text": "西站柜台",
+              "placeholder": false,
+              "rect": {
+                "x": 25,
+                "y": 243,
+                "left": 25,
+                "top": 243,
+                "w": 340,
+                "h": 24,
+                "bottom": 267
+              },
+              "fullyInsideList": true
+            },
+            {
+              "text": "一次使用",
+              "placeholder": false,
+              "rect": {
+                "x": 25,
+                "y": 267,
+                "left": 25,
+                "top": 267,
+                "w": 340,
+                "h": 24,
+                "bottom": 291
+              },
+              "fullyInsideList": true
+            }
+          ],
+          "pageScrollHeight": 844,
+          "viewportHeight": 844
+        },
+        "receipts": [
+          "W014-01 · LF-014 · K02 · 已交物"
+        ]
+      },
+      "secondClick": {
+        "result": "委托已用：拒绝交物",
+        "receipts": 1,
+        "stock": "LF-014 · 已交付",
+        "receiptsText": [
+          "W014-01 · LF-014 · K02 · 已交物"
+        ],
+        "state": {
+          "querySeq": 1,
+          "currentSeq": 1,
+          "current": "有效",
+          "handedOver": true,
+          "receiptNo": 1,
+          "stock": "East",
+          "handovers": [
+            {
+              "id": "LF-014",
+              "person": "K02",
+              "delegation": "W014-01"
+            }
+          ]
+        }
+      },
+      "afterReload": {
+        "receipts": [
+          "W014-01 · LF-014 · K02 · 已交物"
+        ],
+        "count": "1",
+        "stock": "LF-014 · 已交付",
+        "status": "有效",
+        "state": {
+          "querySeq": 1,
+          "currentSeq": 1,
+          "current": "有效",
+          "handedOver": true,
+          "receiptNo": 1,
+          "stock": "East",
+          "handovers": [
+            {
+              "id": "LF-014",
+              "person": "K02",
+              "delegation": "W014-01"
+            }
+          ]
+        }
+      },
+      "requestOrder": [
+        "GET /delegation.html",
+        "GET /delegation.js",
+        "GET /staff-core.js",
+        "GET /valid.json"
+      ],
+      "jsonResponses": [
+        {
+          "path": "/valid.json",
+          "at": 1796757105306
+        },
+        {
+          "path": "/valid.json",
+          "at": 1796757106569
+        }
+      ],
+      "resourceStats": {
+        "scripts": [
+          {
+            "name": "http://127.0.0.1:44127/delegation.js",
+            "encodedBodySize": 2950
+          },
+          {
+            "name": "http://127.0.0.1:44127/staff-core.js",
+            "encodedBodySize": 1300
+          }
+        ]
+      }
+    },
+    "withdrawRace": {
+      "beforeArrival": {
+        "status": "等待核验",
+        "object": "LF-014",
+        "stock": "LF-014 · 在库",
+        "receiptCount": 0,
+        "receive": {
+          "x": 14,
+          "y": 348,
+          "left": 14,
+          "top": 348,
+          "w": 362,
+          "h": 42.5,
+          "bottom": 390.5
+        },
+        "receiveVisible": true,
+        "evidence": {
+          "x": 14,
+          "y": 140,
+          "left": 14,
+          "top": 140,
+          "w": 362,
+          "h": 158,
+          "bottom": 298
+        },
+        "evidenceLines": 5,
+        "evidenceOccupiedPx": 158,
+        "evidenceList": {
+          "scrollHeight": 120,
+          "clientHeight": 120,
+          "innerScrollRequired": false
+        },
+        "lines": [
+          {
+            "text": "—",
+            "placeholder": true,
+            "rect": {
+              "x": 25,
+              "y": 171,
+              "left": 25,
+              "top": 171,
+              "w": 340,
+              "h": 24,
+              "bottom": 195
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "—",
+            "placeholder": true,
+            "rect": {
+              "x": 25,
+              "y": 195,
+              "left": 25,
+              "top": 195,
+              "w": 340,
+              "h": 24,
+              "bottom": 219
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "—",
+            "placeholder": true,
+            "rect": {
+              "x": 25,
+              "y": 219,
+              "left": 25,
+              "top": 219,
+              "w": 340,
+              "h": 24,
+              "bottom": 243
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "—",
+            "placeholder": true,
+            "rect": {
+              "x": 25,
+              "y": 243,
+              "left": 25,
+              "top": 243,
+              "w": 340,
+              "h": 24,
+              "bottom": 267
+            },
+            "fullyInsideList": true
+          },
+          {
+            "text": "—",
+            "placeholder": true,
+            "rect": {
+              "x": 25,
+              "y": 267,
+              "left": 25,
+              "top": 267,
+              "w": 340,
+              "h": 24,
+              "bottom": 291
+            },
+            "fullyInsideList": true
+          }
+        ],
+        "pageScrollHeight": 844,
+        "viewportHeight": 844
+      },
+      "statusAfterEarlierResponse": {
+        "status": "已撤回",
+        "lines": [
+          "第2日撤回",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        "stock": "LF-014 · 在库",
+        "receipts": [],
+        "state": {
+          "querySeq": 3,
+          "currentSeq": 3,
+          "current": "已撤回",
+          "handedOver": false,
+          "receiptNo": 0,
+          "stock": "East",
+          "handovers": []
+        },
+        "receivePresent": true
+      },
+      "clickAfterWithdraw": {
+        "result": "拒绝交物：委托无效或已撤回",
+        "receipts": [],
+        "stock": "LF-014 · 在库",
+        "state": {
+          "querySeq": 3,
+          "currentSeq": 3,
+          "current": "已撤回",
+          "handedOver": false,
+          "receiptNo": 0,
+          "stock": "East",
+          "handovers": []
+        }
+      },
+      "timingMs": {
+        "validResponses": [
+          513,
+          636
+        ],
+        "expiredResponses": [
+          62
+        ]
+      },
+      "requestOrder": [
+        "GET /delegation.html",
+        "GET /delegation.js",
+        "GET /staff-core.js",
+        "GET /valid.json",
+        "GET /expired.json"
+      ]
+    },
+    "clerkEntry": {
+      "stock": "LF-014 · 在库",
+      "requests": [
+        "/clerk.html",
+        "/clerk.js",
+        "/staff-core.js",
+        "/delegation.html",
+        "/delegation.js",
+        "/staff-core.js",
+        "/valid.json"
+      ]
+    },
+    "publicBoundary": {
+      "links": [
+        "/clerk.html"
+      ],
+      "requests": [
+        "http://127.0.0.1:44127/",
+        "http://127.0.0.1:44127/public.js"
+      ],
+      "gateText": "此页面需要柜台身份"
+    }
+  },
+  "assertions": [
+    {
+      "name": "资料到达前状态为等待核验",
+      "ok": true,
+      "detail": "等待核验"
+    },
+    {
+      "name": "资料到达前原物与交物入口就位",
+      "ok": true,
+      "detail": "原物=LF-014 保管=LF-014 · 在库 入口={\"x\":14,\"y\":348,\"left\":14,\"top\":348,\"w\":362,\"h\":42.5,\"bottom\":390.5}"
+    },
+    {
+      "name": "冷开导航至首份核验资料稳定 ≤ 2s（含 650ms 延迟）",
+      "ok": true,
+      "detail": "949.2ms"
+    },
+    {
+      "name": "首份核验资料为有效委托且五行齐全",
+      "ok": true,
+      "detail": "本人授权 | 仅 LF-014 | 仅 K02 | 西站柜台 | 一次使用"
+    },
+    {
+      "name": "从导航到首份稳定无近期输入布局偏移 ≤ 0.008",
+      "ok": true,
+      "detail": "CLS=0（条目 0，非输入 0）"
+    },
+    {
+      "name": "资料到达前后交物入口位置不变",
+      "ok": true,
+      "detail": "前 top=348 left=14；后 top=348 left=14"
+    },
+    {
+      "name": "资料到达前后证据区域占用不变",
+      "ok": true,
+      "detail": "前 高=158px 行=5；后 高=158px 行=5"
+    },
+    {
+      "name": "读完五行证据无需在证据区内滚动",
+      "ok": true,
+      "detail": "{\"scrollHeight\":120,\"clientHeight\":120,\"innerScrollRequired\":false}"
+    },
+    {
+      "name": "五行证据不依赖页面滚动即可读（证据区在视口内）",
+      "ok": true,
+      "detail": "证据区 bottom=298 视口高=844"
+    },
+    {
+      "name": "办理中保留可核对的原物",
+      "ok": true,
+      "detail": "原物=LF-014 保管=LF-014 · 在库"
+    },
+    {
+      "name": "交物后保管状态为已交付",
+      "ok": true,
+      "detail": "LF-014 · 已交付"
+    },
+    {
+      "name": "只产生一条对应回执",
+      "ok": true,
+      "detail": "W014-01 · LF-014 · K02 · 已交物"
+    },
+    {
+      "name": "交物回执计数为 1 且核心记录 1 条",
+      "ok": true,
+      "detail": "[{\"id\":\"LF-014\",\"person\":\"K02\",\"delegation\":\"W014-01\"}]"
+    },
+    {
+      "name": "页面确认 LF-014 已交给 K02",
+      "ok": true,
+      "detail": "K02 已实收 LF-014"
+    },
+    {
+      "name": "同一委托再点提示已用",
+      "ok": true,
+      "detail": "委托已用：拒绝交物"
+    },
+    {
+      "name": "再点后交物记录保持一致（仍 1 条）",
+      "ok": true,
+      "detail": "1 条 / 核心 1 条"
+    },
+    {
+      "name": "再点后保管状态保持一致（已交付）",
+      "ok": true,
+      "detail": "LF-014 · 已交付"
+    },
+    {
+      "name": "刷新后交物记录保持一致（仍 1 条）",
+      "ok": true,
+      "detail": "1 条 / 核心 1 条"
+    },
+    {
+      "name": "刷新后保管状态保持一致（已交付）",
+      "ok": true,
+      "detail": "LF-014 · 已交付"
+    },
+    {
+      "name": "刷新后同一委托再点仍提示已用",
+      "ok": true,
+      "detail": "委托已用：拒绝交物"
+    },
+    {
+      "name": "撤回场景初始样本：LF-014 在库",
+      "ok": true,
+      "detail": "LF-014 · LF-014 · 在库"
+    },
+    {
+      "name": "等较早查询回应后页面仍显示撤回",
+      "ok": true,
+      "detail": "已撤回"
+    },
+    {
+      "name": "撤回后证据区不再展示有效委托五项",
+      "ok": true,
+      "detail": "第2日撤回 | — | — | — | —"
+    },
+    {
+      "name": "撤回后交物入口仍在（可点击以得到拒绝）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "保管记录仍为在库",
+      "ok": true,
+      "detail": "LF-014 · 在库 / East"
+    },
+    {
+      "name": "撤回后点击交物被拒绝",
+      "ok": true,
+      "detail": "拒绝交物：委托无效或已撤回"
+    },
+    {
+      "name": "撤回后没有交物回执",
+      "ok": true,
+      "detail": "0 条 / 核心 0 条"
+    },
+    {
+      "name": "撤回后保管状态仍为在库",
+      "ok": true,
+      "detail": "LF-014 · 在库"
+    },
+    {
+      "name": "柜台页链接进入代领核验页可用",
+      "ok": true,
+      "detail": "LF-014 · 在库"
+    },
+    {
+      "name": "公众公告不链接代领核验页",
+      "ok": true,
+      "detail": "/clerk.html"
+    },
+    {
+      "name": "公众公告不加载代领核验模块与委托证据",
+      "ok": true,
+      "detail": "http://127.0.0.1:44127/, http://127.0.0.1:44127/public.js"
+    },
+    {
+      "name": "公众公告不泄露物主/代领人/授权依据",
+      "ok": true,
+      "detail": "多站失物公告失物编号 查询Blue flask · East/West service柜台入口\n"
+    },
+    {
+      "name": "通用柜台页对公众仍门控",
+      "ok": true,
+      "detail": "此页面需要柜台身份"
+    }
+  ],
+  "allPassed": true
+}

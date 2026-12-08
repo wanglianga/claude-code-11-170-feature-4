@@ -1,0 +1,68 @@
+{
+  "site": "http://127.0.0.1:41643",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "sample": "附件 dist/app.js 原始代领核验样例",
+  "before": {
+    "label": "before",
+    "status": "等待核验",
+    "receive": {
+      "top": 245.4375,
+      "left": 20,
+      "width": 80,
+      "height": 37
+    },
+    "details": {
+      "top": 215.4375,
+      "height": 26,
+      "lines": 0,
+      "clientHeight": 24,
+      "scrollHeight": 24,
+      "innerScrollRequired": false
+    },
+    "pageScroll": 844,
+    "viewport": 844,
+    "clsSoFar": 0
+  },
+  "after": {
+    "label": "after",
+    "status": "有效",
+    "receive": {
+      "top": 380.4375,
+      "left": 20,
+      "width": 80,
+      "height": 37
+    },
+    "details": {
+      "top": 215.4375,
+      "height": 161,
+      "lines": 5,
+      "clientHeight": 159,
+      "scrollHeight": 159,
+      "innerScrollRequired": false
+    },
+    "pageScroll": 844,
+    "viewport": 844,
+    "clsSoFar": 0.019229689360077264
+  },
+  "buttonShiftPx": 135,
+  "detailsHeightChangePx": 135,
+  "cls": 0.01923,
+  "layoutShiftEntries": [
+    {
+      "value": 0.019229689360077264,
+      "hadRecentInput": false
+    }
+  ],
+  "status": "有效",
+  "lines": [
+    "本人授权",
+    "仅 LF-014",
+    "仅 K02",
+    "西站柜台",
+    "一次使用"
+  ],
+  "conclusion": "原始样例的 #details 在资料到达后由空区域追加五行，交物按钮被向下推开；证据区高度随内容增长。本仓库修订页把五行槽位预先占好，按钮与证据区位置不变。"
+}

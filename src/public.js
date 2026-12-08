@@ -7,7 +7,8 @@ const DIRECTORY = {
 
 export function publicNotice(app) {
   app.innerHTML = '<h1>多站失物公告</h1><form><label>失物编号 <input value=LF-014></label>'
-    + '<button>查询</button></form><output>等待查询</output><p><a href="/clerk.html">柜台入口</a></p>';
+    + '<button>查询</button></form><output>等待查询</output>'
+    + '<p><a href="/clerk.html">柜台入口</a></p>';
   app.querySelector('form').onsubmit = (e) => {
     e.preventDefault();
     const hit = DIRECTORY[app.querySelector('input').value.trim()];

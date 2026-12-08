@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>限物代领核验</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;color:#182536;background:#f4f7fa}
+main{max-width:430px;margin:0 auto;padding:10px 14px 20px}
+h1{font-size:20px;line-height:26px;margin:4px 0 8px}
+.card{background:#fff;border:1px solid #a4b3c6;border-radius:6px;padding:6px 10px;margin:6px 0}
+.kv{display:flex;justify-content:space-between;gap:10px;line-height:24px}
+.kv span{color:#5b6b80}
+strong{font-weight:600;text-align:right}
+.actions{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+button{font:inherit;padding:5px 10px;margin:0}
+#receive{width:100%;font:inherit;font-weight:600;padding:8px 10px;margin:0}
+#receive[data-ready="0"]{color:#5b6b80}
+#status{display:inline-block;min-width:5.5em;line-height:24px;text-align:right;color:#173e73}
+#evidence{margin:6px 0}
+.evidence-list{list-style:none;margin:0;padding:0}
+.evidence-list li{height:24px;line-height:24px;white-space:nowrap;overflow:hidden}
+#result{min-height:24px;line-height:24px;margin:6px 0;padding:0 2px}
+#receipts{list-style:none;margin:0;padding:0;min-height:48px}
+#receipts li{height:24px;line-height:24px}
+</style>
+<main id="app"></main>
+<script type="module">
+  // 限物代领核验页是西站柜台工作面（对应附件样例的柜台页），冷开即可使用；
+  // 身份边界落在入口之间：公众公告只显示公开描述、不链接/不加载本页与委托证据，
+  // 通用柜台页 /clerk.html 仍需柜台身份。
+  import('/delegation.js').then((m) => m.boot(document.querySelector('#app')));
+</script>
+</html>

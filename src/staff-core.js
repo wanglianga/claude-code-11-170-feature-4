@@ -47,4 +47,28 @@ export function history(id = ITEM) {
   return read().filter((e) => e.id === id);
 }
 
+// 限物代领的交物记录：位于保管日志之外、只追加。同一委托只允许一条回执，
+// 即便重复点击或并发点击，也由核心层幂等拒绝，不会产生第二条。
+const HANDOVER_KEY = 'handover-receipts';
+const readHandovers = () => JSON.parse(sessionStorage.getItem(HANDOVER_KEY) || '[]');
+const writeHandovers = (log) => sessionStorage.setItem(HANDOVER_KEY, JSON.stringify(log));
+
+export function handoverHistory(id = ITEM) {
+  return readHandovers().filter((e) => e.id === id);
+}
+
+export function recordHandover(id, person, delegation) {
+  const log = readHandovers();
+  if (log.some((e) => e.delegation === delegation)) return null;   // 该委托已用
+  const entry = { id, person, delegation };
+  log.push(entry);
+  writeHandovers(log);
+  return entry;
+}
+
+// 保管状态：没有交物回执即为在库；有回执即已交付。
+export function inStock(id = ITEM) {
+  return handoverHistory(id).length === 0;
+}
+
 export function output(node, text) { node.textContent = text; }

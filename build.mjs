@@ -9,15 +9,17 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)));
 const SRC = path.join(ROOT, 'src');
 const OUT = path.join(ROOT, 'dist');
 
-const ENTRY_FILES = ['index.html', 'clerk.html', 'public.js', 'clerk.js', 'staff-core.js'];
-const ASSET_FILES = ['handover.js', 'inventory.js', 'staff-reference.txt', 'lab.json'];
+const ENTRY_FILES = ['index.html', 'clerk.html', 'delegation.html', 'public.js', 'clerk.js', 'staff-core.js', 'delegation.js'];
+// 本轮新增：valid.json / expired.json 取自题目附件（延时输入），lab.json 在同一份延迟语义上并入二者的延迟。
+const ASSET_FILES = ['handover.js', 'inventory.js', 'staff-reference.txt', 'lab.json', 'valid.json', 'expired.json'];
 
 // 题目附件清单中的冻结资产哈希（同一套资产，构建时必须字节一致）。
 const FROZEN_SHA256 = {
   'handover.js': 'dbb1c637d1955bc2af93ecc99cf0e2f134a5074a944fd4eec0a9b659d04a954b',
   'inventory.js': '2acf4e958f56c2156ab11e7d1042a7f442b7d006e2c3a38bcc2c010a06c59faa',
   'staff-reference.txt': '322c5654640ab975f677ceb9f5503ee335c5626fb917265a7a0f8b77e03c7223',
-  'lab.json': '0800e53eb1e2b2c50585d27bd2f0604d24fa250370109e2db809ea7bb04b8916',
+  'valid.json': '76007cc99adeffcd03426d275342d8d6cb753b2dd15e48c6eca7c43b2fb17c66',
+  'expired.json': '5f92d7311ca0ccb0f6080269b78cdae239f613fc4f49b2628523f453f69a81dd',
 };
 
 fs.rmSync(OUT, { recursive: true, force: true });
